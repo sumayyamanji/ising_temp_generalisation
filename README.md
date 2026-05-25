@@ -1,4 +1,4 @@
-# Ising Sampler — Temperature Generalization Experiment
+# Ising Sampler: Temperature Generalization Experiment
 
 Trains a temperature-conditioned transformer on several temperatures, 
 then tests whether it generalizes to temperatures it has never seen.
